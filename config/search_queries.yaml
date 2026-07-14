@@ -1,0 +1,48 @@
+searches:
+  - name: author_alert
+    retmax: 20
+    query: >
+      (june ch[au] AND upenn[ad]) OR
+      (mackall cl[au] AND stanford[ad]) OR
+      (eyquem j[au] AND ucsf[ad]) OR
+      (sadelain m[au] AND columbia[ad]) OR
+      (ruella m[au] AND upenn[ad]) OR
+      (garcia kc[au] AND stanford[ad]) OR
+      (lim wa[au] AND ucsf[ad]) OR
+      (roybal kt[au] AND ucsf[ad]) OR
+      (birnbaum me[au] AND mit[ad]) OR
+      (khalil as[au] AND boston[ad]) OR
+      (chen s[au] AND yale[ad]) OR
+      (maus mv[au] AND ("massachusetts general hospital"[ad] OR mgh[ad] OR harvard[ad])) OR
+      (marson a[au] AND ucsf[ad]) OR
+      (riddell sr[au] AND ("fred hutch"[ad] OR "fred hutchinson"[ad] OR "university of washington"[ad]))
+
+  - name: top_journal_alert
+    retmax: 15
+    query: >
+      (
+        "chimeric antigen receptor"[tiab] OR
+        "CAR-T"[tiab] OR
+        "CAR T"[tiab] OR
+        "CAR T cell*"[tiab] OR
+        "CAR T-cell*"[tiab] OR
+        "CAR T therapy"[tiab]
+      )
+      AND
+      (
+        "Nature"[jour] OR
+        "Science"[jour] OR
+        "Cell"[jour] OR
+        "Nature Medicine"[jour] OR
+        "Nature Biotechnology"[jour] OR
+        "Nature Cancer"[jour] OR
+        "Cancer Cell"[jour] OR
+        "Cancer Discovery"[jour] OR
+        "Immunity"[jour] OR
+        "The New England Journal of Medicine"[jour] OR
+        "The Lancet"[jour] OR
+        "The Lancet Oncology"[jour] OR
+        "Blood"[jour] OR
+        "Journal of Clinical Oncology"[jour] OR
+        "Clinical Cancer Research"[jour]
+      )

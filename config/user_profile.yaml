@@ -1,0 +1,80 @@
+language: en
+summary_style: concise
+
+core_topics:
+  - "CAR-T"
+  - "chimeric antigen receptor"
+  - "engineered T cells"
+  - "human T cells"
+  - "CRISPR-edited T cells"
+  - "receptor engineering"
+  - "cell therapy engineering"
+
+priority_rules:
+  abstract_required_preferred: true
+  original_research_preferred: true
+  human_t_cell_bonus: true
+  top_journal_bonus: true
+  clinical_trial_penalty: true
+  review_penalty: true
+
+preferred_article_types:
+  - "original research"
+  - "research article"
+
+deprioritized_article_types:
+  - "review"
+  - "editorial"
+  - "comment"
+  - "news"
+  - "perspective"
+
+preferred_biology:
+  - "human T cell"
+  - "primary human T cells"
+  - "human-derived T cells"
+  - "patient-derived T cells"
+
+top_journals:
+  - "Nature"
+  - "Science"
+  - "Cell"
+  - "Nature Medicine"
+  - "Nature Biotechnology"
+  - "Cancer Cell"
+  - "Cancer Discovery"
+  - "Blood"
+  - "Journal of Clinical Oncology"
+  - "Clinical Cancer Research"
+
+top_authors:
+  - "June CH"
+  - "Mackall CL"
+  - "Eyquem J"
+  - "Sadelain M"
+  - "Ruella M"
+  - "Garcia KC"
+  - "Lim WA"
+  - "Roybal KT"
+  - "Birnbaum ME"
+  - "Khalil AS"
+  - "Maus MV"
+  - "Marson A"
+  - "Riddell SR"
+
+priority_keywords:
+  - "CAR-T"
+  - "chimeric antigen receptor"
+  - "engineered T cells"
+  - "human T cell"
+  - "primary human T cells"
+  - "patient-derived T cells"
+  - "CRISPR"
+  - "receptor engineering"
+
+deprioritized_keywords:
+  - "clinical trial"
+  - "phase I"
+  - "phase II"
+  - "phase 1"
+  - "phase 2"
