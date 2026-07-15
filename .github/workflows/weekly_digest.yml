@@ -1,0 +1,42 @@
+name: Weekly CAR-T Digest
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 12 * * 1'
+
+jobs:
+  run-digest:
+    runs-on: ubuntu-latest
+
+    env:
+      EMAIL_SENDER: ${{ secrets.EMAIL_SENDER }}
+      EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+      EMAIL_RECIPIENT: ${{ secrets.EMAIL_RECIPIENT }}
+      USE_LLM: ${{ secrets.USE_LLM }}
+      MAX_NEW_PAPERS: 5
+      NCBI_TOOL: car_t_second_brain
+      NCBI_EMAIL: ${{ secrets.EMAIL_SENDER }}
+
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run paper ingestion
+        run: python -m app.main
+
+      - name: Build digest
+        run: python -m app.digest
+
+      - name: Send digest email
+        run: python -m app.send_digest
